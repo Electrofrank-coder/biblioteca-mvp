@@ -1,0 +1,12 @@
+{
+  "libros": [
+    {"id":"L-001","titulo":"Clean Code","autor":"Robert C. Martin","anio":2008,"isbn":"978-0132350884","categoria":"tecnologia","disponible":true,"sinopsis":"Buenas prácticas de programación."},
+    {"id":"L-002","titulo":"The Pragmatic Programmer","autor":"Andrew Hunt","anio":1999,"isbn":"978-0201616224","categoria":"tecnologia","disponible":true},
+    {"id":"L-003","titulo":"Cosmos","autor":"Carl Sagan","anio":1980,"isbn":"978-0345331359","categoria":"ciencia","disponible":false,"sinopsis":"Divulgación astronómica."},
+    {"id":"L-004","titulo":"Cien años de soledad","autor":"Gabriel García Márquez","anio":1967,"isbn":"978-0307474728","categoria":"literatura","disponible":true},
+    {"id":"L-005","titulo":"Sapiens","autor":"Yuval Noah Harari","anio":2011,"isbn":"978-0062316097","categoria":"historia","disponible":true,"sinopsis":"Historia de la humanidad."},
+    {"id":"L-006","titulo":"Designing Data-Intensive Applications","autor":"Martin Kleppmann","anio":2017,"isbn":"978-1449373320","categoria":"tecnologia","disponible":false},
+    {"id":"L-007","titulo":"A Brief History of Time","autor":"Stephen Hawking","anio":1988,"isbn":"978-0553380163","categoria":"ciencia","disponible":true},
+    {"id":"L-008","titulo":"Don Quijote de la Mancha","autor":"Miguel de Cervantes","anio":1605,"isbn":"978-8420412146","categoria":"literatura","disponible":true,"sinopsis":"Clásico de la literatura española."}
+  ]
+}
