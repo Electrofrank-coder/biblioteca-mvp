@@ -1,0 +1,5 @@
+{
+  "editor.formatOnSave": true,
+  "dart.lineLength": 80,
+  "dart.previewFlutterUiGuides": true
+}
